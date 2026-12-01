@@ -14,7 +14,7 @@
 - `<区服>/tables/<表名>.json`：2264 张配置表，一张表一个文件。
 - `<区服>/version.json`：客户端版本、各资源包版本、文本条数。
 - `CN/asset-paths.json`：资源 ID 到资源路径。
-- `apc/`：[AzurPromiliaCopilot](https://github.com/X-Zero-L/AzurPromiliaCopilot) 用的整理数据：日常委托、危机讨伐、往厄残影、活跃任务、游记任务、家园配方 / 种子 / 食物 / 订单和道具；`icons/` 是这些道具的图标，`text/` 是各语言的名称，日文名称来自日服客户端同 ID 的行。
+- `apc/`：[AzurPromiliaCopilot](https://github.com/X-Zero-L/AzurPromiliaCopilot) 用的整理数据：日常委托、危机讨伐、往厄残影、活跃任务、游记任务、家园配方 / 种子 / 食物 / 订单和道具；大世界的地图（`world_planes`）、区域多边形（`world_regions`）、大地图地名（`world_labels`）、标记点与传送点（`world_markers`、`world_marker_types`）、全部静态摆放物（`world_objects`）、采集物、首领、奇波、奇波蛋和野外采集建筑。`icons/` 是道具图标，`map_textures/` 是小地图切块、地图、迷雾 / 边界 SDF 和地图图标（无损 WebP，`map_textures.json` 记录资源路径、尺寸、所属地图与行列），`text/` 是各语言的名称，日文名称来自日服客户端同 ID 的行。坐标为游戏世界坐标（米），x 向东、z 向北。
 
 ## 表格式
 
@@ -56,6 +56,6 @@ Game data of Azur Promilia (蓝色星原：旅谣): the config tables and texts 
 - `<server>/tables/<table>.json`: 2264 config tables, one file each, in the format above. Columns with `"text": true` hold text keys, look them up in `texts` by language.
 - `<server>/version.json`: client version, resource versions and text counts.
 - `CN/asset-paths.json`: resource id to resource path.
-- `apc/`: the data [AzurPromiliaCopilot](https://github.com/X-Zero-L/AzurPromiliaCopilot) uses, with item icons and the names in every language.
+- `apc/`: the data [AzurPromiliaCopilot](https://github.com/X-Zero-L/AzurPromiliaCopilot) uses, with item icons and the names in every language; open-world maps, region polygons, map labels, markers and teleports, every static object placement, gathering, bosses, kibo, eggs and collection buildings. `map_textures/` holds the minimap tiles, maps, SDF masks and map icons as lossless WebP, described by `map_textures.json`. Positions are game world metres, x east and z north.
 
 The data is updated after game updates, the commit message names the versions. No extraction tool is provided. The game data is the property of its developer and publisher; this repository is for study and research only.
