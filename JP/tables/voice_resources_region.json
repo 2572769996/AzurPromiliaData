@@ -1,0 +1,1 @@
+{"columns":[{"comment":"ID","name":"id","text":false,"type":"int"},{"comment":"地区","name":"region","text":false,"type":"string"},{"comment":"语种","name":"language","text":false,"type":"string"},{"comment":"默认语种","name":"defualtLang","text":false,"type":"string"}],"name":"voice_resources_region","row_width":16,"rows":[],"texts":{}}

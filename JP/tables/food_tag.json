@@ -1,0 +1,1 @@
+{"columns":[{"comment":"食物标签ID","name":"id","text":false,"type":"int"},{"comment":"名字","name":"name","text":false,"type":"string"}],"name":"food_tag","row_width":8,"rows":[],"texts":{}}

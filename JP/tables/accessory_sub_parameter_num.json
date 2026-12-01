@@ -1,0 +1,1 @@
+{"columns":[{"comment":"ID","name":"id","text":false,"type":"int"},{"comment":"稀有度（对应装备主表）","name":"rarity","text":false,"type":"int"}],"name":"accessory_sub_parameter_num","row_width":8,"rows":[{"id":1,"rarity":0},{"id":2,"rarity":1},{"id":3,"rarity":2},{"id":4,"rarity":3},{"id":5,"rarity":4}],"texts":{}}

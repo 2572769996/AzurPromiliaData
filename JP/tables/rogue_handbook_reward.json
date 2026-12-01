@@ -1,0 +1,1 @@
+{"columns":[{"comment":"ID","name":"id","text":false,"type":"int"},{"comment":"类型","name":"type","text":false,"type":"int"},{"comment":"数量要求","name":"numrequire","text":false,"type":"int"},{"comment":"收集奖励","name":"reward","text":false,"type":"string"}],"name":"rogue_handbook_reward","row_width":16,"rows":[],"texts":{}}

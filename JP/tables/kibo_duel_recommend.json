@@ -1,0 +1,1 @@
+{"columns":[{"comment":"ID","name":"id","text":false,"type":"int"},{"comment":"阵容名称","name":"groupname","text":false,"type":"string"},{"comment":"阵容奇波","name":"groupkibo","text":false,"type":"string"}],"name":"kibo_duel_recommend","row_width":12,"rows":[],"texts":{}}

@@ -1,0 +1,1 @@
+{"columns":[{"comment":"ID","name":"id","text":false,"type":"int"},{"comment":"商品id","name":"itemId","text":false,"type":"string"},{"comment":"映射pid","name":"productId","text":false,"type":"string"}],"name":"purchase_nk","row_width":12,"rows":[],"texts":{}}

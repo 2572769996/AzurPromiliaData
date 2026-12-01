@@ -1,0 +1,1 @@
+{"columns":[{"comment":"主宅id","name":"id","text":false,"type":"int"},{"comment":"解锁条件","name":"unlockCondition","text":false,"type":"string"},{"comment":"空间id","name":"space","text":false,"type":"string"},{"comment":"导出的蓝图名","name":"decorblueprint","text":false,"type":"string"}],"name":"home_grade_attribute","row_width":16,"rows":[],"texts":{}}

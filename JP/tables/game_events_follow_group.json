@@ -1,0 +1,1 @@
+{"columns":[{"comment":"关注有礼id","name":"id","text":false,"type":"int"},{"comment":"显示内容","name":"showType","text":false,"type":"string"},{"comment":"掉落","name":"followReward","text":false,"type":"string"}],"name":"game_events_follow_group","row_width":12,"rows":[{"followReward":"5000006","id":15001,"showType":"2401|2402"}],"texts":{}}

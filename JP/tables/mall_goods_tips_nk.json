@@ -1,0 +1,1 @@
+{"columns":[{"comment":"主键ID","name":"Id","text":false,"type":"int"},{"comment":"提示界面类型","name":"tipsType","text":false,"type":"int"},{"comment":"提示界面ID","name":"tipsId","text":false,"type":"int"},{"comment":"是否显示","name":"IsEnable","text":false,"type":"bool"}],"name":"mall_goods_tips_nk","row_width":16,"rows":[],"texts":{}}

@@ -1,0 +1,1 @@
+{"columns":[{"comment":"ID","name":"id","text":false,"type":"int"},{"comment":"所属任务","name":"taskId","text":false,"type":"int"}],"name":"ui_guide_group","row_width":8,"rows":[{"id":100,"taskId":1001}],"texts":{}}

@@ -1,0 +1,1 @@
+{"columns":[{"comment":"id","name":"id","text":false,"type":"int"},{"comment":"发放邮件id","name":"mailId","text":false,"type":"int"}],"name":"mail_auto","row_width":8,"rows":[{"id":1,"mailId":3003},{"id":2,"mailId":3004},{"id":3,"mailId":3005},{"id":4,"mailId":3006},{"id":5,"mailId":3007}],"texts":{}}

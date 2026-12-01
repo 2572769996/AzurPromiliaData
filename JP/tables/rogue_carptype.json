@@ -1,0 +1,1 @@
+{"columns":[{"comment":"圣物ID","name":"id","text":false,"type":"int"},{"comment":"道具icon\nplan_***_code\\Config\\config.ini\nEquipmentItem = UI/Atlas/EquipmentItem/tex_icon_equipment_item_{}.png","name":"littleicon","text":false,"type":"string"}],"name":"rogue_carptype","row_width":8,"rows":[],"texts":{}}

@@ -1,0 +1,1 @@
+{"columns":[{"comment":"ID\n","name":"id","text":false,"type":"int"},{"comment":"活动名称","name":"name","text":false,"type":"string"},{"comment":"页签名称","name":"tutorialName","text":false,"type":"string"},{"comment":"页签图标","name":"tutorialIcon","text":false,"type":"string"}],"name":"game_activity","row_width":16,"rows":[],"texts":{}}

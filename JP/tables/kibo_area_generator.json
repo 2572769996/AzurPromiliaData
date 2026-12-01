@@ -1,0 +1,1 @@
+{"columns":[{"comment":"id","name":"id","text":false,"type":"int"},{"comment":"触发时间","name":"timelimit","text":false,"type":"string"},{"comment":"规则ruleid","name":"ruleIdSet","text":false,"type":"string"},{"comment":"生效数量","name":"selectedCount","text":false,"type":"int"}],"name":"kibo_area_generator","row_width":16,"rows":[],"texts":{}}

@@ -1,0 +1,1 @@
+{"columns":[{"comment":"页签ID","name":"id","text":false,"type":"int"},{"comment":"页签名称","name":"name","text":true,"type":"string"},{"comment":"页签排序","name":"sort","text":false,"type":"int"}],"name":"chat_setting_tab","row_width":12,"rows":[{"id":1,"name":"4294967552","sort":1},{"id":2,"name":"8589934848","sort":2}],"texts":{"ja-JP":{"4294967552":"チャット吹き出し","8589934848":"チャット背景"}}}
