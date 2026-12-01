@@ -1,0 +1,1 @@
+{"columns":[{"comment":"序号","name":"id","text":false,"type":"int"},{"comment":"超异奇波刷新组ID","name":"poolID","text":false,"type":"int"},{"comment":"星级权重","name":"tierWeight","text":false,"type":"string"}],"name":"nestcoop_pool_tier","row_width":12,"rows":[],"texts":{}}

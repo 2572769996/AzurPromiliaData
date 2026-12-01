@@ -1,0 +1,1 @@
+{"columns":[{"comment":"技能模块","name":"id","text":false,"type":"int"},{"comment":"技能模块使用Tag","name":"moduleTags","text":false,"type":"string"}],"name":"skill_module","row_width":8,"rows":[{"id":1,"moduleTags":"1|2|3|7"},{"id":2,"moduleTags":"1|3|4"},{"id":3,"moduleTags":"1|5"},{"id":4,"moduleTags":"1|2|3|6"},{"id":5,"moduleTags":"1|2|3|4|7"}],"texts":{}}

@@ -1,0 +1,1 @@
+{"columns":[{"comment":"id","name":"id","text":false,"type":"int"},{"comment":"历史最高三星通关轮替深渊关卡数量","name":"highestLevel","text":false,"type":"int"},{"comment":"本次直接通关三星层数","name":"skipLevel","text":false,"type":"int"}],"name":"abbys_direct_pass","row_width":12,"rows":[{"highestLevel":7,"id":1,"skipLevel":4},{"highestLevel":6,"id":2,"skipLevel":3}],"texts":{}}

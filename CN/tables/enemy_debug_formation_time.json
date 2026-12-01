@@ -1,0 +1,1 @@
+{"columns":[{"comment":"大波次ID","name":"id","text":false,"type":"int"},{"comment":"间隔时间","name":"time","text":false,"type":"int"}],"name":"enemy_debug_formation_time","row_width":8,"rows":[{"id":1,"time":-1},{"id":2,"time":30},{"id":3,"time":-1}],"texts":{}}

@@ -1,0 +1,1 @@
+{"columns":[{"comment":"效果ID\n版本ID2位+类型2位+顺序3位","name":"id","text":false,"type":"int"},{"comment":"效果类型","name":"effectcasetype","text":false,"type":"int"},{"comment":"效果","name":"effectcasepara","text":false,"type":"string"}],"name":"rogue_emergencies_effectcase","row_width":12,"rows":[],"texts":{}}

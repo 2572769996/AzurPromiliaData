@@ -1,0 +1,1 @@
+{"columns":[{"comment":"ID","name":"id","text":false,"type":"int"},{"comment":"需求英雄","name":"heroId","text":false,"type":"int"},{"comment":"提示内容","name":"tips","text":false,"type":"string"}],"name":"pet_tips","row_width":12,"rows":[],"texts":{}}

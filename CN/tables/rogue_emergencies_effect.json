@@ -1,0 +1,1 @@
+{"columns":[{"comment":"事件ID","name":"id","text":false,"type":"int"},{"comment":"效果名称","name":"name","text":false,"type":"string"},{"comment":"效果1类型","name":"effectcasegroup","text":false,"type":"string"}],"name":"rogue_emergencies_effect","row_width":12,"rows":[],"texts":{}}

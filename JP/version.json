@@ -1,0 +1,19 @@
+{
+ "region": "JP",
+ "platform": "windows",
+ "client_version": "jp-pc-1.0.2",
+ "resource_versions": {
+  "default_package": "3075915",
+  "raw_base_package": "3075915",
+  "raw_nostreaming_package": "3075915",
+  "raw_streaming_package": "3075915",
+  "static_package": "3075915"
+ },
+ "languages": [
+  "jp"
+ ],
+ "tables": 2264,
+ "text_counts": {
+  "ja-JP": 445534
+ }
+}

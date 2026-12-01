@@ -1,0 +1,1 @@
+{"columns":[{"comment":"选项","name":"id","text":false,"type":"int"},{"comment":"选项名字","name":"name","text":true,"type":"string"}],"name":"chat_list","row_width":8,"rows":[{"id":1,"name":"4294967552"},{"id":2,"name":"8589934848"},{"id":3,"name":"12884902144"}],"texts":{"zh-CN":{"12884902144":"好友","4294967552":"频道","8589934848":"私聊"}}}

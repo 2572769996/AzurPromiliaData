@@ -1,0 +1,1 @@
+{"columns":[{"comment":"id","name":"id","text":false,"type":"int"},{"comment":"对应积分","name":"score","text":false,"type":"int"},{"comment":"奖励","name":"reward","text":false,"type":"string"}],"name":"tower_reward","row_width":12,"rows":[],"texts":{}}

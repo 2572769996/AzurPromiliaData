@@ -1,0 +1,19 @@
+{
+ "region": "CN",
+ "platform": "android",
+ "client_version": "1.0.1",
+ "resource_versions": {
+  "default_package": "3292500",
+  "raw_base_package": "3292500",
+  "raw_nostreaming_package": "3292500",
+  "raw_streaming_package": "3292500",
+  "static_package": "2868078"
+ },
+ "languages": [
+  "chs"
+ ],
+ "tables": 2264,
+ "text_counts": {
+  "zh-CN": 450376
+ }
+}

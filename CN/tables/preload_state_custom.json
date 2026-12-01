@@ -1,0 +1,1 @@
+{"columns":[{"comment":"自定义预加载Id","name":"id","text":false,"type":"int"},{"comment":"动画状态","name":"animStates","text":false,"type":"string"}],"name":"preload_state_custom","row_width":8,"rows":[{"animStates":"Hit","id":10001}],"texts":{}}

@@ -1,0 +1,1 @@
+{"columns":[{"comment":"敌人ID","name":"id","text":false,"type":"int"},{"comment":"平面Avatar","name":"avatarTexture","text":false,"type":"string"}],"name":"dungeon_enemy","row_width":8,"rows":[{"avatarTexture":"001","id":4001}],"texts":{}}

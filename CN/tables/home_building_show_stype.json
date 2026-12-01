@@ -1,0 +1,1 @@
+{"columns":[{"comment":"类型ID","name":"id","text":false,"type":"int"},{"comment":"类型名称","name":"name","text":false,"type":"string"},{"comment":"类型图标","name":"typeicon","text":false,"type":"string"}],"name":"home_building_show_stype","row_width":12,"rows":[],"texts":{}}

@@ -1,0 +1,1 @@
+{"columns":[{"comment":"活动ID","name":"gameEventsId","text":false,"type":"int"},{"comment":"本期包含的章节组","name":"chapterGroup","text":false,"type":"int"},{"comment":"本期开放的任务组","name":"taskGroup","text":false,"type":"int"},{"comment":"赛季资源","name":"artGroup","text":false,"type":"int"}],"name":"repeat_event_activity","row_width":16,"rows":[],"texts":{}}

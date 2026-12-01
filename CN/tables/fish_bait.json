@@ -1,0 +1,1 @@
+{"columns":[{"comment":"ID","name":"id","text":false,"type":"int"},{"comment":"鱼饵名字","name":"fishRodName","text":false,"type":"string"},{"comment":"稀有度","name":"rarity","text":false,"type":"int"},{"comment":"鱼竿在钓鱼主界面的ICON","name":"iconMain","text":false,"type":"string"}],"name":"fish_bait","row_width":16,"rows":[],"texts":{}}

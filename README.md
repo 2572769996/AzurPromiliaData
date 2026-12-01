@@ -1,0 +1,61 @@
+**| [English](#english) | 简体中文 |**
+
+# AzurPromiliaData
+
+蓝色星原：旅谣（Azur Promilia）的游戏数据，从官方客户端解出的配置表和文本。
+
+| 目录 | 区服 | 客户端 | 资源版本 | 文本 |
+| --- | --- | --- | --- | --- |
+| `CN` | 国服 | Android 1.0.1 | 3292500 | 简体中文 |
+| `JP` | 日服 | PC 1.0.2 | 3075915 | 日本語 |
+
+## 目录
+
+- `<区服>/tables/<表名>.json`：2264 张配置表，一张表一个文件。
+- `<区服>/version.json`：客户端版本、各资源包版本、文本条数。
+- `CN/asset-paths.json`：资源 ID 到资源路径。
+- `apc/`：[AzurPromiliaCopilot](https://github.com/X-Zero-L/AzurPromiliaCopilot) 用的整理数据：日常委托、危机讨伐、往厄残影、活跃任务、游记任务、家园配方 / 种子 / 食物 / 订单和道具；`icons/` 是这些道具的图标，`text/` 是各语言的名称，日文名称来自日服客户端同 ID 的行。
+
+## 表格式
+
+```json
+{
+  "name": "currency",
+  "columns": [
+    {"name": "id", "type": "int", "text": false, "comment": "id"},
+    {"name": "name", "type": "string", "text": true, "comment": "道具名"}
+  ],
+  "rows": [
+    {"id": 3, "name": "12884902144", "icon": "UI/Icon/Currency/tex_icon_currency_stamina.png"}
+  ],
+  "texts": {
+    "zh-CN": {"12884902144": "原初之流"}
+  }
+}
+```
+
+`text` 为 `true` 的列存的是文本键，到 `texts` 里按语言查。`comment` 是游戏策划表自带的列注释。
+
+## 说明
+
+- 游戏更新后更新数据，提交信息写明客户端和资源版本。
+- 不提供解包工具。
+- 游戏数据的版权归游戏的开发和发行方所有，本仓库仅供学习和研究。
+
+---
+
+## English
+
+Game data of Azur Promilia (蓝色星原：旅谣): the config tables and texts extracted from the official clients.
+
+| Folder | Server | Client | Resources | Texts |
+| --- | --- | --- | --- | --- |
+| `CN` | China | Android 1.0.1 | 3292500 | Simplified Chinese |
+| `JP` | Japan | PC 1.0.2 | 3075915 | Japanese |
+
+- `<server>/tables/<table>.json`: 2264 config tables, one file each, in the format above. Columns with `"text": true` hold text keys, look them up in `texts` by language.
+- `<server>/version.json`: client version, resource versions and text counts.
+- `CN/asset-paths.json`: resource id to resource path.
+- `apc/`: the data [AzurPromiliaCopilot](https://github.com/X-Zero-L/AzurPromiliaCopilot) uses, with item icons and the names in every language.
+
+The data is updated after game updates, the commit message names the versions. No extraction tool is provided. The game data is the property of its developer and publisher; this repository is for study and research only.

@@ -1,0 +1,1 @@
+{"columns":[{"comment":"ID","name":"id","text":false,"type":"int"},{"comment":"路线池","name":"graphgather","text":false,"type":"int"},{"comment":"权重","name":"weight","text":false,"type":"int"},{"comment":"具体路线ID","name":"graphid","text":false,"type":"int"}],"name":"rogue_gather_graph","row_width":16,"rows":[],"texts":{}}

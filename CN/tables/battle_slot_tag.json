@@ -1,0 +1,1 @@
+{"columns":[{"comment":"id","name":"id","text":false,"type":"int"},{"comment":"tag值","name":"tagValue","text":false,"type":"int"},{"comment":"tag名称","name":"tagName","text":false,"type":"string"}],"name":"battle_slot_tag","row_width":12,"rows":[{"id":1,"tagName":"近战","tagValue":1},{"id":2,"tagName":"远程","tagValue":2},{"id":3,"tagName":"特殊","tagValue":4}],"texts":{}}

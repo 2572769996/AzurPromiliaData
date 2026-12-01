@@ -1,0 +1,1 @@
+{"columns":[{"comment":"任务事件类型","name":"id","text":false,"type":"int"},{"comment":"任务事件描述","name":"desc","text":true,"type":"string"}],"name":"task_event","row_width":8,"rows":[{"desc":"4299262263552","id":1001},{"desc":"4303557230848","id":1002},{"desc":"4307852198144","id":1003}],"texts":{"zh-CN":{"4299262263552":"与npc交互","4303557230848":"与物件交互","4307852198144":"完成剧情"}}}

@@ -1,0 +1,1 @@
+{"columns":[{"comment":"ID","name":"id","text":false,"type":"int"},{"comment":"屏蔽物件参数","name":"spawnerID","text":false,"type":"int"},{"comment":"屏蔽物件类型","name":"spawnerType","text":false,"type":"int"}],"name":"unblock_rule","row_width":12,"rows":[],"texts":{}}

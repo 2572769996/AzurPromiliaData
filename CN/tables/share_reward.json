@@ -1,0 +1,1 @@
+{"columns":[{"comment":"主键ID","name":"rewardId","text":false,"type":"int"},{"comment":"奖励类型","name":"rewardType","text":false,"type":"int"},{"comment":"掉落奖励ID","name":"shareDrop","text":false,"type":"int"}],"name":"share_reward","row_width":12,"rows":[{"rewardId":1,"rewardType":1,"shareDrop":5000008}],"texts":{}}

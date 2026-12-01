@@ -1,0 +1,1 @@
+{"columns":[{"comment":"烟花图标","name":"icon","text":false,"type":"string"},{"comment":"烟花预设切图2","name":"pic_2","text":false,"type":"string"},{"comment":"烟花预设切图3","name":"pic_3","text":false,"type":"string"},{"comment":"烟花预制体坐标缩放\n（x,y,scale,mobileScale）","name":"partical_pos_scale","text":false,"type":"string"}],"name":"festival_fireworks_type","row_width":16,"rows":[],"texts":{}}

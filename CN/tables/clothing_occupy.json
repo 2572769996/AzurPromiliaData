@@ -1,0 +1,1 @@
+{"columns":[{"comment":"占据位置ID","name":"id","text":false,"type":"int"},{"comment":"所属部位","name":"partId","text":false,"type":"int"}],"name":"clothing_occupy","row_width":8,"rows":[{"id":1,"partId":2},{"id":2,"partId":2},{"id":3,"partId":2},{"id":4,"partId":2},{"id":5,"partId":3},{"id":6,"partId":3},{"id":7,"partId":4},{"id":8,"partId":4},{"id":9,"partId":4}],"texts":{}}

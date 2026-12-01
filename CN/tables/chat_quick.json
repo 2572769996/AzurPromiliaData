@@ -1,0 +1,1 @@
+{"columns":[{"comment":"id","name":"id","text":false,"type":"int"},{"comment":"words","name":"words","text":true,"type":"string"}],"name":"chat_quick","row_width":8,"rows":[{"id":1,"words":"4294967552"},{"id":2,"words":"8589934848"},{"id":3,"words":"12884902144"}],"texts":{"zh-CN":{"12884902144":"谢谢~","4294967552":"你好","8589934848":"再见"}}}

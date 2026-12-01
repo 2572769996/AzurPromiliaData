@@ -1,0 +1,1 @@
+{"columns":[{"comment":"类型ID","name":"id","text":false,"type":"int"},{"comment":"类型名称","name":"name","text":false,"type":"string"},{"comment":"类型图标","name":"typeicon","text":false,"type":"string"},{"comment":"小类列表","name":"typelist","text":false,"type":"string"}],"name":"home_decoration_show_type","row_width":16,"rows":[],"texts":{}}

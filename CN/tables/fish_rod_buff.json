@@ -1,0 +1,1 @@
+{"columns":[{"comment":"ID","name":"id","text":false,"type":"int"},{"comment":"ICON","name":"icon","text":false,"type":"string"},{"comment":"描述","name":"desc","text":false,"type":"string"},{"comment":"对应鱼塘ID","name":"pondId","text":false,"type":"string"}],"name":"fish_rod_buff","row_width":16,"rows":[],"texts":{}}
