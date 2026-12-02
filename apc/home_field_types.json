@@ -1,0 +1,1 @@
+[{"building":20161,"id":"1","key":"home_field_type:1","name":{"zh-CN":"旱田"},"name_sources":{"zh-CN":"1.0.1"},"source":{"row_id":1,"table":"home_fieldtype"},"water_max":360,"water_time":2},{"building":20331,"id":"3","key":"home_field_type:3","name":{"zh-CN":"良田"},"name_sources":{"zh-CN":"1.0.1"},"source":{"row_id":3,"table":"home_fieldtype"},"water_max":360,"water_time":2}]
